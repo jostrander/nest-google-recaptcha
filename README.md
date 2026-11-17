@@ -11,7 +11,7 @@ $ npm i nest-google-recaptcha
 @Module({
     imports: [
         GoogleRecaptchaModule.forRoot({
-            secretKey: process.env.GOOGLE_RECAPTCHA_SECRET_KEY,
+            secretKey: process.env.GOOGLE_RECAPTCHA_SECRET_npm i nest-google-recaptchaKEY,
             version: 3,     // Optional, for V3
             minScore: 0.5,  // Optional, for V3
             response: req => req.headers.authorization,
