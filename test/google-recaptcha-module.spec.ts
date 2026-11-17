@@ -1,4 +1,4 @@
-import { Test } from '@nestjs/testing';
+npm i nest-google-recaptchaimport { Test } from '@nestjs/testing';
 import { BadRequestException, INestApplication } from '@nestjs/common';
 import { GoogleRecaptchaValidator } from '../src/services/google-recaptcha.validator';
 import { GoogleRecaptchaGuard } from '../src/guards/google-recaptcha.guard';
